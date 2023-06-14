@@ -4,6 +4,93 @@
 
 
 ## How to play Factions?
+Minecraft Factions is a popular game mode that involves forming alliances, building bases, and engaging in PvP battles with other factions. Here are some general steps to get started:
+
+- Join a Faction or create your own: Once you've joined a server, you can either join an existing Faction or create your own. If you're new to the game, it may be helpful to join an established Faction to learn the ropes.
+
+- Build your base: Your Faction will need a base to store resources and defend against attacks from other Factions. You can build your base anywhere in the world, but it's important to choose a location that's well-hidden and defensible.
+
+- Gather resources: To build and expand your base, you'll need to gather resources such as wood, stone, and iron. You can mine these resources from the environment or trade with other players.
+
+- Form alliances: Factions can form alliances with each other to increase their power and protect themselves from enemies. You can negotiate alliances with other Factions through chat or private messages.
+
+- Engage in PvP battles: Factions can engage in PvP battles with each other to gain control of territory and resources. It's important to have strong defenses and well-trained fighters to succeed in these battles.
+
+- Expand your influence: As your Faction grows stronger, you can expand your influence by claiming more territory and establishing outposts in strategic locations.
+
+Remember, Minecraft Factions is a complex game mode with many different strategies and playstyles. These steps should give you a general idea of how to play, but there's much more to discover as you explore the game further.
+
 
 ### List of some useful commands:
-* `/back` : This command is used to get back to the place where you have died. Making it easy for you to collect your items faster. [**PS**: the command doesn't work if you have died in nether or end world, as most of people die there because of lava or falling into the void]
+- `/f create <name>` - Create your own faction.
+- `/f who <name>` - Show faction information.
+- `/f tag <name>` - Change your faction name.
+- `/f join <name>` - Join to the faction.
+- `/f list` - List all factions.
+- `/f top` - View the richest factions.
+- `/f map` - Map of the surrounding area, click chunks to claim.
+- `/f sethome` - Set your faction home.
+- `/f home` - Go to your faction home.
+- `/f title <playername> <title>` - Set a player's title, color codes supported.
+- `/f ban` - Ban a member from your faction.
+- `/f unban` - Unban a member from your faction.
+- `/f banlist` - List banned players from your faction.
+- `/f lowpower` - List player with power under max from your faction.
+- `/f coords` - Broadcast your location to your faction.
+- `/f showclaims` - List all claims from your faction.
+- `/f leave` - Leave your faction.
+- `/f invite <playerName>` - Invite a player to your faction.
+- `/f deinvite <playerName>` - Revoke invitation to player.
+- `/f claim` - Claim a land for your faction.
+- `/f unclaim` - Unclaim land from your faction.
+- `/f kick <playerName>` - Kick player from your faction.
+- `/f mod <playerName>` - Set player to mod role in faction.
+- `/f coleader <playerName>` - Set player to coleader role in faction.
+- `/f leader <playerName> - Set player role to leader in faction.
+- `/f chat <Faction | Ally | Public>` - Switch to Faction/Ally/Public chat.
+- `/f warp` - Opens the warp menu.
+- `/f setwarp` - Set a warp.
+- `/f perms` - Change what players can do in your claims.
+- `/f upgrades` - Upgrade various perks in your faction.
+- `/f checkpoint` - Set a faction checkpoint.
+- `/f tnt` add/take <amount> - Faction Based TNT Bank.
+- `/f tntfill` <radius> <amount> - Tnt fill integrated into the tntbank!
+- `/f chest` - Open a virtual faction chest! 
+- `/f version` - Display current faction version.
+- `/f shop` - Open Shop GUI.
+- `/f check` - Manage All Check Settings.
+- `/f weewoo` - Alert all faction members you are being raided.
+- `/f missions` - Open/Manage all mission/objectives to complete!
+- `/f alts` - Manage All Alts via commands.
+- `/f corner` - Use this command in a corner chunk, to claim your entire buffer.
+- `/f logout` - Safetly logout, hcf style.
+- `/f global` - toggle public chat off and only allow faction based chats.
+- `/f points` - Check your factions points.
+- `/f invsee` - Check a faction members inventory.
+- `/f stealth` - Go into stealth mode to not disable enemies flight.
+- `/f notifications` - Disable or enable faction claim notifications.
+- `/f wild` - Teleport to a random location is a specific radius.
+
+## Casino
+
+<div align=center>
+    <img src="https://cdn.discordapp.com/attachments/1051849558902194187/1118476485926342666/2023-06-14_14.08.12.png?width=1044&height=538"/>
+</div>
+
+_In Casino there various Slot Machines with different Particles but they are the same._
+
+Once you right click the Slot Machines which would open an interface where one can bet and play various games and buy Chip. 
+
+<div align=center>
+    <img src="https://cdn.discordapp.com/attachments/1051849558902194187/1118482771149590548/image.png?width=1044&height=538"/>
+</div>
+
+**What is a Chip?** <br>
+<br>
+One needs Chip to bet in a game. Without chips one cannot play any game in casino. <br>
+There are 3 types of Chip : 
+- Chip 100$
+- Chip 1000$
+- Chip 10000$ <br>
+
+_One can buy these Chip buy Left Clicking the Sunflower in the Casino Interface_
