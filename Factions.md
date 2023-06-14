@@ -46,7 +46,7 @@ Remember, Minecraft Factions is a complex game mode with many different strategi
 - `/f kick <playerName>` - Kick player from your faction.
 - `/f mod <playerName>` - Set player to mod role in faction.
 - `/f coleader <playerName>` - Set player to coleader role in faction.
-- `/f leader <playerName> - Set player role to leader in faction.
+- `/f leader <playerName>` - Set player role to leader in faction.
 - `/f chat <Faction | Ally | Public>` - Switch to Faction/Ally/Public chat.
 - `/f warp` - Opens the warp menu.
 - `/f setwarp` - Set a warp.
