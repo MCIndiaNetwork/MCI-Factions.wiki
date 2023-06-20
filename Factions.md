@@ -94,3 +94,12 @@ There are 3 types of Chip :
 - Chip 10000$ <br>
 
 _One can buy/sell these Chip by Left/Right Clicking the Sunflower in the Casino Interface_
+
+
+## Warps
+
+## Shop
+
+## Ranks
+
+## Economy
