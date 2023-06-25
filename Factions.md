@@ -70,6 +70,15 @@ Remember, Minecraft Factions is a complex game mode with many different strategi
 - `/f stealth` - Go into stealth mode to not disable enemies flight.
 - `/f notifications` - Disable or enable faction claim notifications.
 - `/f wild` - Teleport to a random location is a specific radius.
+- `/rtp` - Teleport to a random safe location in the wild.
+- `/rules` - Read all the rules given in it and act accordingly or else we may need to take harsh actions.
+- `/shop` - Opens up a shop interface for you, which is used to buy/sell items from shop.
+- `/warps` - Shows all the places one can warp.
+- `/kits` - This command is used to access the kits that server offers for various players.
+- `/bounty` - 
+- `/leaderboards` - Shows the current Leaderboard consisting of top Factions.
+- `/daily` - 
+- `/vote` - Gives few voting site links, where one can vote daily to get some reward.
 
 ## Casino
 
