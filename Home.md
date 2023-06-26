@@ -105,6 +105,15 @@ There are 3 types of Chip :
 _One can buy/sell these Chip by Left/Right Clicking the Sunflower in the Casino Interface_
 
 
+
+## Envoys
+
+https://github.com/MCIndiaNetwork/MCI-Factions/assets/96543076/b5d4135b-a65f-4701-8c42-d4ad6e91ae92
+
+In simple words its like an drop party. At an interval of 1 hour, 20 Crates are dropped at various location at Spawn. One need to find them and left/right before the envoy ends to claim a reward. When the Envoy starts its broadcasted in the chat, so don't miss out.
+
+There is another item called **Flare**. One can place it to start a Envoy.
+
 ## Warps
 
 ## Shop
