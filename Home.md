@@ -112,7 +112,17 @@ https://github.com/MCIndiaNetwork/MCI-Factions/assets/96543076/b5d4135b-a65f-470
 
 In simple words its like an drop party. At an interval of 1 hour, 20 Crates are dropped at various location at Spawn. One need to find them and left/right before the envoy ends to claim a reward. When the Envoy starts its broadcasted in the chat, so don't miss out.
 
-There is another item called **Flare**. One can place it to start a Envoy.
+There is another item called **Flare**. One can place it to start an Envoy.
+
+## Jackpot
+
+![Jackpot1](https://github.com/MCIndiaNetwork/MCI-Factions/assets/96543076/5ff44e49-80cb-44d1-b8a6-0b765f3a2321)
+
+Its a Server Jackpot that occurs once a day. One can buy tickets of the jackpot using their in-game Balance. The winner decided is random, and the winner get all the Money that is collect by selling the tickets (-20% tax).
+- If you don't feel lucky enough, one can buy multiple tickets to increase their winning chances.
+- One can buy tickets using the command : `/jackpot buy <amount>`
+- `<amount>` is the number of tickets you wanna buy, then click CONFIRM to confirm your buy.
+- Total tickets sold, Number of tickets one bought, winning chances etc. all can be seen in : `/jackpot`
 
 ## Warps
 
