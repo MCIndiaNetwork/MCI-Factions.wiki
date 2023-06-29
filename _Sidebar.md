@@ -1,0 +1,17 @@
+![MCI logo](https://media.discordapp.net/attachments/901843180318760970/928522594188148757/mci_wiki_logo.png)
+
+
+## [How to play Factions](https://github.com/MCIndiaNetwork/MCI-Factions/wiki#how-to-play-factions)
+* ### [World Information](https://github.com/MCIndiaNetwork/MCI-Factions/wiki#world-information)
+* ### [Commands](https://github.com/MCIndiaNetwork/MCI-Factions/wiki#list-of-some-useful-commands)
+* ### [Warps](https://github.com/MCIndiaNetwork/MCI-Factions/wiki#warps)
+* ### [Shop](https://github.com/MCIndiaNetwork/MCI-Factions/wiki#shop)
+  - [Vanilla Shop](https://github.com/MCIndiaNetwork/MCI-Factions/wiki#vanilla-shop)
+  - [Spawner Shop](https://github.com/MCIndiaNetwork/MCI-Factions/wiki#spawner-shop)
+* ### [Ranks](https://github.com/MCIndiaNetwork/MCI-Factions/wiki#ranks)
+  - [Progression Ranks](https://github.com/MCIndiaNetwork/MCI-Factions/wiki#1-progression-ranks)
+  - [Donator Ranks](https://github.com/MCIndiaNetwork/MCI-Factions/wiki#2-donator-ranks)
+* ### [Casino](https://github.com/MCIndiaNetwork/MCI-Factions/wiki#casino)
+* ### [Envoys](https://github.com/MCIndiaNetwork/MCI-Factions/wiki#envoys)
+* ### [Jackpot](https://github.com/MCIndiaNetwork/MCI-Factions/wiki#jackpot)
+* ### [Gallery](https://github.com/MCIndiaNetwork/MCI-Factions/wiki#gallery)
