@@ -21,7 +21,16 @@ Minecraft Factions is a popular game mode that involves forming alliances, build
 Remember, Minecraft Factions is a complex game mode with many different strategies and playstyles. These steps should give you a general idea of how to play, but there's much more to discover as you explore the game further.
 
 
-### List of some useful commands:
+## World Information
+**Size of Each World in the Server :**
+- Overworld : 10k x 10k Blocks
+- Nether : 1.25k x 1.25k Blocks
+- End : 5k x 5k Blocks
+
+_PvP is Enable in all the Worlds_
+
+
+## List of some useful commands:
 - `/f create <name>` - Create your own faction.
 - `/f who <name>` - Show faction information.
 - `/f tag <name>` - Change your faction name.
@@ -80,14 +89,6 @@ Remember, Minecraft Factions is a complex game mode with many different strategi
 - `/daily` - 
 - `/vote` - Gives few voting site links, where one can vote daily to get some reward.
 
-
-## World Information
-**Size of Each World in the Server :**
-- Overworld : 10k x 10k Blocks
-- Nether : 1.25k x 1.25k Blocks
-- End : 5k x 5k Blocks
-
-_PvP is Enable in all the Worlds_
 
 
 ## Warps
