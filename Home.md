@@ -81,7 +81,18 @@ Remember, Minecraft Factions is a complex game mode with many different strategi
 - `/vote` - Gives few voting site links, where one can vote daily to get some reward.
 
 
+## World Information
+**Size of Each World in the Server :**
+- Overworld : 10k x 10k Blocks
+- Nether : 1.25k x 1.25k Blocks
+- End : 5k x 5k Blocks
+
+_PvP is Enable in all the Worlds_
+
+
 ## Warps
+`Image not available`
+
 There are various warps what can be used to teleport to important locations quickly.
 
 One can check all the warps using the command `/warps`
