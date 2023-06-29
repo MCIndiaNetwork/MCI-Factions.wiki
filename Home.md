@@ -128,6 +128,35 @@ Its a Server Jackpot that occurs once a day. One can buy tickets of the jackpot 
 
 ## Shop
 
+### Vanilla Shop
+
+### Spawner Shop
+<p float="left">
+<img src="https://cdn.discordapp.com/attachments/1051849558902194187/1123670675496906823/spawner1.png?width=1044&height=538"/>
+<img src="https://cdn.discordapp.com/attachments/1051849558902194187/1123670675752755290/spawner2.png?width=1044&height=538"/>
+</p>
+
 ## Ranks
+
+Ranks are a very useful feature to somewhat judge the progression of an individual in the game. And for the same reason we got some ranks that players could get in the Factions Server. These ranks are divided into two types : 
+### 1. Progression Ranks
+- Peasant
+- Recruit
+- Soldier
+- Knight
+- Overlord
+- Deity <br>
+
+_These ranks can be bought using in-game Money by using the command :_ `/ranks`
+### 2. Donator Ranks
+- Lord
+- Noble
+- Warlord
+- Champion
+- Emperor
+- Ascendant <br>
+
+_These are Donator ranks and can only be got if you donate for the community. For Further info you can always visit our [website](https://mcindia.net/)._
+
 
 ## Economy
