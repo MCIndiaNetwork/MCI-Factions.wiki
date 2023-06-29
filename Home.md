@@ -205,18 +205,13 @@ Its a Server Jackpot that occurs once a day. One can buy tickets of the jackpot 
 
 ![](https://cdn.discordapp.com/attachments/1051849558902194187/1123999406774034482/2023-06-28_22.05.55.png)
 
-![](https://cdn.discordapp.com/attachments/1051849558902194187/1123999406061006868/2023-06-28_22.05.04.png)
-
-![](https://cdn.discordapp.com/attachments/1051849558902194187/1123999396640596008/2023-06-28_22.48.18.png)
+![](https://cdn.discordapp.com/attachments/1051849558902194187/1123999406061006868/2023-06-28_22.05.04.png)![](https://cdn.discordapp.com/attachments/1051849558902194187/1123999396640596008/2023-06-28_22.48.18.png)
 
 ![](https://cdn.discordapp.com/attachments/1051849558902194187/1123999395462008952/2023-06-28_22.46.07.png)
 
 ![](https://cdn.discordapp.com/attachments/1051849558902194187/1123999392974786621/2023-06-28_22.50.59.png)
 
-![](https://cdn.discordapp.com/attachments/1051849558902194187/1123999394757353523/2023-06-28_22.14.15.png)
-
-![](https://cdn.discordapp.com/attachments/1051849558902194187/1123999393696190545/2023-06-28_23.01.11.png)
-
+![](https://cdn.discordapp.com/attachments/1051849558902194187/1123999394757353523/2023-06-28_22.14.15.png)![](https://cdn.discordapp.com/attachments/1051849558902194187/1123999393696190545/2023-06-28_23.01.11.png)
 
 <br>
 <br>
