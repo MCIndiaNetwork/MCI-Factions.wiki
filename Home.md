@@ -80,6 +80,71 @@ Remember, Minecraft Factions is a complex game mode with many different strategi
 - `/daily` - 
 - `/vote` - Gives few voting site links, where one can vote daily to get some reward.
 
+
+## Warps
+There are various warps what can be used to teleport to important locations quickly.
+
+One can check all the warps using the command `/warps`
+
+
+
+## Shop
+
+### Vanilla Shop
+`Image not available`
+
+These consists of Blocks, Food, Mob Drops etc. And one can buy or sell those using in-game balance.
+
+_This Shop GUI can be opened by using_ `/shop`
+
+### Spawner Shop
+<p float="center">
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.discordapp.com/attachments/1051849558902194187/1123670675496906823/spawner1.png?" width="38%"/> 
+&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.discordapp.com/attachments/1051849558902194187/1123670675752755290/spawner2.png?" width="48.6%"/>
+</p>
+
+The spawner shop can also be accessed using `/shop`
+Spawners can be bought using experience(xp). But the twist is that one need to unlock a certain mob spawner before you are able to buy it.
+
+**Example :** `Tier 2 (Cow & Pig) 20,000 Kills` So one need to kill 20,000 Cows before the player is able to buy a Cow Spawner.
+
+- **Tier 1** (Endermite & Chicken) 10,000 Kills 
+- **Tier 2** (Cow & Pig) 20,000 Kills 
+- **Tier 3** (Slime & Rabbit) 30,000 Kills
+- **Tier 4** (Creeper & Zombie) 40,000 Kills 
+- **Tier 5** (Stray & Husk) 50,000 Kills 
+- **Tier 6** (Magma Cube & Zoglin) 65,000 Kills
+- **Tier 7** (Skeleton & Spider) 80,000 Kills
+- **Tier 8** (Iron Golem & Polar Bear) 105,000 Kills 
+- **Tier 9** (Pigline & Enderman) 150,000 Kills. 
+- **Tier 10** (Evoker & Wither Skeleton) 150,000 Kills 
+
+## Ranks
+
+Ranks are a very useful feature to somewhat judge the progression of an individual in the game. And for the same reason we got some ranks that players could get in the Factions Server. These ranks are divided into two types : 
+### 1. Progression Ranks
+- Peasant
+- Recruit
+- Soldier
+- Knight
+- Overlord
+- Deity <br>
+
+_These ranks can be bought using in-game Money by using the command :_ `/ranks`
+### 2. Donator Ranks
+- Lord
+- Noble
+- Warlord
+- Champion
+- Emperor
+- Ascendant <br>
+
+_These are Donator ranks and can only be got if you donate for the community. For Further info you can always visit our [website](https://mcindia.net/)._
+
+
+
 ## Casino
 
 <div align=center>
@@ -124,57 +189,40 @@ Its a Server Jackpot that occurs once a day. One can buy tickets of the jackpot 
 - `<amount>` is the number of tickets you wanna buy, then click CONFIRM to confirm your buy.
 - Total tickets sold, Number of tickets one bought, winning chances etc. all can be seen in : `/jackpot`
 
-## Warps
-
-## Shop
-
-### Vanilla Shop
-
-### Spawner Shop
-<p float="center">
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.discordapp.com/attachments/1051849558902194187/1123670675496906823/spawner1.png?" width="38%"/> 
-&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.discordapp.com/attachments/1051849558902194187/1123670675752755290/spawner2.png?" width="48.6%"/>
-</p>
-
-The spawner shop can also be accessed using `/shop`
-Spawners can be bought using experience(xp). But the twist is that one need to unlock a certain mob spawner before you are able to buy it.
-
-**Example :** `Tier 2 (Cow & Pig) 20,000 Kills` So one need to kill 20,000 Cows before the player is able to buy a Cow Spawner.
-
-- Tier 1 (Endermite & Chicken) 10,000 Kills 
-- Tier 2 (Cow & Pig) 20,000 Kills 
-- Tier 3 (Slime & Rabbit) 30,000 Kills
-- Tier 4 (Creeper & Zombie) 40,000 Kills 
-- Tier 5 (Stray & Husk) 50,000 Kills 
-- Tier 6 (Magma Cube & Zoglin) 65,000 Kills
-- Tier 7 (Skeleton & Spider) 80,000 Kills
-- Tier 8 (Iron Golem & Polar Bear) 105,000 Kills 
-- Tier 9 (Pigline & Enderman) 150,000 Kills. 
-- Tier 10 (Evoker & Wither Skeleton) 150,000 Kills 
-
-## Ranks
-
-Ranks are a very useful feature to somewhat judge the progression of an individual in the game. And for the same reason we got some ranks that players could get in the Factions Server. These ranks are divided into two types : 
-### 1. Progression Ranks
-- Peasant
-- Recruit
-- Soldier
-- Knight
-- Overlord
-- Deity <br>
-
-_These ranks can be bought using in-game Money by using the command :_ `/ranks`
-### 2. Donator Ranks
-- Lord
-- Noble
-- Warlord
-- Champion
-- Emperor
-- Ascendant <br>
-
-_These are Donator ranks and can only be got if you donate for the community. For Further info you can always visit our [website](https://mcindia.net/)._
 
 
-## Economy
+## Gallery 
+
+![](https://cdn.discordapp.com/attachments/1051849558902194187/1123999409013796924/2023-06-28_22.00.55.png)
+
+![](https://cdn.discordapp.com/attachments/1051849558902194187/1123999410087542814/2023-06-28_22.01.47.png)
+
+![](https://cdn.discordapp.com/attachments/1051849558902194187/1123999410863485110/2023-06-28_22.02.06.png)
+
+![](https://cdn.discordapp.com/attachments/1051849558902194187/1123999411517792336/2023-06-28_22.02.31.png)
+
+![](https://cdn.discordapp.com/attachments/1051849558902194187/1123999412130168923/2023-06-28_22.02.42.png)
+
+![](https://cdn.discordapp.com/attachments/1051849558902194187/1123999406774034482/2023-06-28_22.05.55.png)
+
+![](https://cdn.discordapp.com/attachments/1051849558902194187/1123999406061006868/2023-06-28_22.05.04.png)
+
+![](https://cdn.discordapp.com/attachments/1051849558902194187/1123999396640596008/2023-06-28_22.48.18.png)
+
+![](https://cdn.discordapp.com/attachments/1051849558902194187/1123999395462008952/2023-06-28_22.46.07.png)
+
+![](https://cdn.discordapp.com/attachments/1051849558902194187/1123999392974786621/2023-06-28_22.50.59.png)
+
+![](https://cdn.discordapp.com/attachments/1051849558902194187/1123999394757353523/2023-06-28_22.14.15.png)
+
+![](https://cdn.discordapp.com/attachments/1051849558902194187/1123999393696190545/2023-06-28_23.01.11.png)
+
+
+<br>
+<br>
+
+- Credits to the Creator(Devs) : [**Ghostaster**](https://mcindia.net/participant/ghost/) & [**Oshimaro**](https://github.com/Oshimaru)
+- Credits to this Wiki : [**Hyprex**](https://github.com/hyprex-deva)
+
+
+
