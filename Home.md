@@ -138,6 +138,22 @@ Its a Server Jackpot that occurs once a day. One can buy tickets of the jackpot 
 <img src="https://cdn.discordapp.com/attachments/1051849558902194187/1123670675752755290/spawner2.png?" width="48.6%"/>
 </p>
 
+The spawner shop can also be accessed using `/shop`
+Spawners can be bought using experience(xp). But the twist is that one need to unlock a certain mob spawner before you are able to buy it.
+
+**Example :** `Tier 2 (Cow & Pig) 20,000 Kills` So one need to kill 20,000 Cows before the player is able to buy a Cow Spawner.
+
+- Tier 1 (Endermite & Chicken) 10,000 Kills 
+- Tier 2 (Cow & Pig) 20,000 Kills 
+- Tier 3 (Slime & Rabbit) 30,000 Kills
+- Tier 4 (Creeper & Zombie) 40,000 Kills 
+- Tier 5 (Stray & Husk) 50,000 Kills 
+- Tier 6 (Magma Cube & Zoglin) 65,000 Kills
+- Tier 7 (Skeleton & Spider) 80,000 Kills
+- Tier 8 (Iron Golem & Polar Bear) 105,000 Kills 
+- Tier 9 (Pigline & Enderman) 150,000 Kills. 
+- Tier 10 (Evoker & Wither Skeleton) 150,000 Kills 
+
 ## Ranks
 
 Ranks are a very useful feature to somewhat judge the progression of an individual in the game. And for the same reason we got some ranks that players could get in the Factions Server. These ranks are divided into two types : 
