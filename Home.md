@@ -132,8 +132,9 @@ Its a Server Jackpot that occurs once a day. One can buy tickets of the jackpot 
 
 ### Spawner Shop
 <p float="left">
-<img src="https://cdn.discordapp.com/attachments/1051849558902194187/1123670675496906823/spawner1.png?width=1044&height=538"/>
-<img src="https://cdn.discordapp.com/attachments/1051849558902194187/1123670675752755290/spawner2.png?width=1044&height=538"/>
+<img src="https://cdn.discordapp.com/attachments/1051849558902194187/1123670675496906823/spawner1.png?" width="38%"/> 
+&nbsp;
+<img src="https://cdn.discordapp.com/attachments/1051849558902194187/1123670675752755290/spawner2.png?" width="48.6%"/>
 </p>
 
 ## Ranks
