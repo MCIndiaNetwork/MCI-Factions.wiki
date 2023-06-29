@@ -131,7 +131,7 @@ Its a Server Jackpot that occurs once a day. One can buy tickets of the jackpot 
 ### Vanilla Shop
 
 ### Spawner Shop
-<p float="left">
+<p float="center">
 <img src="https://cdn.discordapp.com/attachments/1051849558902194187/1123670675496906823/spawner1.png?" width="38%"/> 
 &nbsp;&nbsp;&nbsp;&nbsp;
 <img src="https://cdn.discordapp.com/attachments/1051849558902194187/1123670675752755290/spawner2.png?" width="48.6%"/>
