@@ -92,9 +92,20 @@ _PvP is Enable in all the Worlds_
 
 
 ## Warps
-`Image not available`
 
-There are various warps what can be used to teleport to important locations quickly.
+<div align=center>
+    <img src="https://cdn.discordapp.com/attachments/1051849558902194187/1127618751550984192/image.png?width=1044&height=538"/>
+</div>
+
+There are various warps what can be used to teleport to important locations quickly.  
+The Warps are : 
+- Crates
+- Tutorial
+- Factions Top
+- Cosmetics
+- PvP
+- Dailies
+- Custom Enchants
 
 One can check all the warps using the command `/warps`
 
@@ -103,9 +114,13 @@ One can check all the warps using the command `/warps`
 ## Shop
 
 ### Vanilla Shop
-`Image not available`
 
-These consists of Blocks, Food, Mob Drops etc. And one can buy or sell those using in-game balance.
+<div align=center>
+    <img src="https://cdn.discordapp.com/attachments/1051849558902194187/1127618751328702564/image.png?width=1044&height=538"/>
+</div>
+
+These consists of 6 categories **Blocks**, **Food**, **Farming**, Mob **Drops**, **Misc** and **Dyes**.  
+_And one can buy or sell those using in-game balance._
 
 _This Shop GUI can be opened by using_ `/shop`
 
@@ -150,10 +165,10 @@ _These ranks can be bought using in-game Money by using the command :_ `/ranks`
 - Noble
 - Warlord
 - Champion
-- Emperor
+- Paragon
 - Ascendant <br>
 
-_These are Donator ranks and can only be got if you donate for the community. For Further info you can always visit our [website](https://mcindia.net/)._
+_These are Donator ranks and can only be got if you donate for the community. For Further info you can always visit our [website](https://mcindia.net/shop)._
 
 
 
