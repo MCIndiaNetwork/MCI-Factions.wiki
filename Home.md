@@ -168,7 +168,7 @@ _These ranks can be bought using in-game Money by using the command :_ `/ranks`
 - Paragon
 - Ascendant <br>
 
-_These are Donator ranks and can only be got if you donate for the community. For Further info you can always visit our [website](https://mcindia.net/shop)._
+_These are Donator ranks and can only be acquired if you donate for the community. For Further info you can always visit our [website](https://mcindia.net/shop)._
 
 
 
