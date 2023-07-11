@@ -86,7 +86,7 @@ _PvP is Enable in all the Worlds_
 - `/kits` - This command is used to access the kits that server offers for various players.
 - `/bounty` - 
 - `/leaderboards` - Shows the current Leaderboard consisting of top Factions.
-- `/daily` - 
+- `/daily` - Displays daily quests
 - `/vote` - Gives few voting site links, where one can vote daily to get some reward.
 
 
@@ -147,6 +147,28 @@ Spawners can be bought using experience(xp). But the twist is that one need to u
 - **Tier 8** (Iron Golem & Polar Bear) 105,000 Kills 
 - **Tier 9** (Pigline & Enderman) 150,000 Kills. 
 - **Tier 10** (Evoker & Wither Skeleton) 150,000 Kills 
+
+
+## Preferences
+
+<div align=center>
+    <img src="https://cdn.discordapp.com/attachments/1118477704895922186/1128357544662945884/image.png?width=1044&height=538"/>
+</div>
+
+This GUI is used to toggle various aspects of yours playing experience in the server, like **Mentions**, **TP Requests**, **Trade Requests**, **Scoreboard** etc. <br>
+_Its can be accessed by right clicking an NPC named_ "**PREFERENCES**" _which can be found in spawn or just by using the command_ `/prefs`
+
+The options show in the above image (from left to right) are : 
+- **Trade Requests** : Toggles Trade request from unknown players. 
+- **Pickup Control** : We can control what to pick and what not to, it has a Whitelist and Blacklist option to customize it on your own.
+- **Scoreboard** : Toggles to hide/show the scoreboard.
+- **Teleport Requests** : Toggles if one would receive any Teleport request or not.
+- **Chat Mentions** : Toggles if anyone can Mention you or not.
+- **Visualizer Holograms** : Toggles on or off display prompts over interactable items.
+- **Visualizer itemdrops** : Toggles on or off display prompts over dropped items.
+- **Visualizer itemstand** : Toggles on or off display prompts over interactable itemsstands.
+- **Profile** : Toggles if anyone would be able to see your profile (by right clicking/using command) or not. 
+
 
 ## Ranks
 
