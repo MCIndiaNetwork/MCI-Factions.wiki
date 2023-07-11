@@ -8,6 +8,7 @@
 * ### [Shop](https://github.com/MCIndiaNetwork/MCI-Factions/wiki#shop)
   - [Vanilla Shop](https://github.com/MCIndiaNetwork/MCI-Factions/wiki#vanilla-shop)
   - [Spawner Shop](https://github.com/MCIndiaNetwork/MCI-Factions/wiki#spawner-shop)
+* ### [Preferences](https://github.com/MCIndiaNetwork/MCI-Factions/wiki#preferences)
 * ### [Ranks](https://github.com/MCIndiaNetwork/MCI-Factions/wiki#ranks)
   - [Progression Ranks](https://github.com/MCIndiaNetwork/MCI-Factions/wiki#1-progression-ranks)
   - [Donator Ranks](https://github.com/MCIndiaNetwork/MCI-Factions/wiki#2-donator-ranks)
