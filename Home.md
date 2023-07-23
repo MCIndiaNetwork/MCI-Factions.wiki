@@ -84,7 +84,7 @@ _PvP is Enable in all the Worlds_
 - `/shop` - Opens up a shop interface for you, which is used to buy/sell items from shop.
 - `/warps` - Shows all the places one can warp.
 - `/kits` - This command is used to access the kits that server offers for various players.
-- `/bounty` - 
+- `/bounty` - One can place bounty on someone and the player who kills that player gets the bounty.
 - `/leaderboards` - Shows the current Leaderboard consisting of top Factions.
 - `/daily` - Displays daily quests
 - `/vote` - Gives few voting site links, where one can vote daily to get some reward.
@@ -116,21 +116,18 @@ One can check all the warps using the command `/warps`
 ### Vanilla Shop
 
 <div align=center>
-    <img src="https://cdn.discordapp.com/attachments/1051849558902194187/1127618751328702564/image.png?width=1044&height=538"/>
+    <img src="https://cdn.discordapp.com/attachments/1051849558902194187/1132567056412319754/image.png?width=1044&height=538"/>
 </div>
 
-These consists of 6 categories **Blocks**, **Food**, **Farming**, Mob **Drops**, **Misc** and **Dyes**.  
+These consists of 6 categories **Blocks**, **Food**, **Decorations**, **Redstone**, **Spawners**, **Ores**,  **Mob Drops**,  **Farming**, and **Misc**.  
 _And one can buy or sell those using in-game balance._
 
 _This Shop GUI can be opened by using_ `/shop`
 
 ### Spawner Shop
-<p float="center">
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.discordapp.com/attachments/1051849558902194187/1123670675496906823/spawner1.png?" width="38%"/> 
-&nbsp;&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.discordapp.com/attachments/1051849558902194187/1123670675752755290/spawner2.png?" width="48.6%"/>
-</p>
+<div align=center>
+    <img src="https://cdn.discordapp.com/attachments/1051849558902194187/1132567056953380945/image.png?width=1044&height=538"/>
+</div>
 
 The spawner shop can also be accessed using `/shop`
 Spawners can be bought using experience(xp). But the twist is that one need to unlock a certain mob spawner before you are able to buy it.
