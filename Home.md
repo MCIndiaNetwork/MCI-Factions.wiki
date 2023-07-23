@@ -130,7 +130,7 @@ _This Shop GUI can be opened by using_ `/shop`
 </div>
 
 The spawner shop can also be accessed using `/shop`
-Spawners can be bought using experience(xp). But the twist is that one need to unlock a certain mob spawner before you are able to buy it.
+Spawners can be bought using Balance. But the twist is that one need to unlock a certain mob spawner before you are able to buy it.
 
 **Example :** `Tier 2 (Cow & Pig) 20,000 Kills` So one need to kill 20,000 Cows before the player is able to buy a Cow Spawner.
 
