@@ -190,7 +190,7 @@ _These ranks can be bought using in-game Money by using the command :_ `/ranks`
 _These are Donator ranks and can only be acquired if you donate for the community. For Further info you can always visit our [website](https://mcindia.net/shop)._
 
 
-
+<!---
 ## Casino
 
 <div align=center>
@@ -214,7 +214,7 @@ There are 3 types of Chip :
 - Chip 10000$ <br>
 
 _One can buy/sell these Chip by Left/Right Clicking the Sunflower in the Casino Interface_
-
+-->
 
 
 ## Envoys
