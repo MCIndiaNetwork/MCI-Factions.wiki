@@ -225,6 +225,44 @@ In simple words its like an drop party. At an interval of 1 hour, 20 Crates are 
 
 There is another item called **Flare**. One can place it to start an Envoy.
 
+
+## KOTH
+
+Also known as **King of the Hill** (KOTH), its main aim is to stay in the KOTH Zone for a certain period of time to win the rewards. 
+When a player enters the KOTH Zone, the time required to stay in the Zone is shown in the Chat.  
+**PvP is Enable** so one have to fight their way to get in the zone and stay there.  
+_And better watch your back as there will custom mobs spawning too._
+
+There are 4 KOTH Zones :  
+
+### Grass Zone KOTH
+- Schedule:  Every Hour
+- Rewards: 2500, 1 Enchanted Gapple, 1 Random Simple Enchant Book  
+
+### Aqua Zone KOTH 
+- Schedule: Every 4 Hours
+- Rewards: 5000, 2 Enchanted Gapples, 1 Random Unique Enchant Book  
+
+### End Zone KOTH
+- Schedule: Every 8 Hours
+- Rewards: 10000, 4 Enchanted Gapples, 2 Vertical Cobblestone Genbucket, 2 Horizontal Cobblestone Genbucket, 1 Random Elite Enchant Book  
+
+### Nether Zone KOTH 
+- Schedule: Every 16 Hours
+- Rewards: 20000, 8 Enchanted Gapples, 1 Creeper Egg, 1 Random Wand Summon, 1 Random Ultimate Enchant Book   
+
+
+
+Nether Zone KOTH             |  Aqua Zone KOTH
+:-------------------------:|:-------------------------:
+![](https://cdn.discordapp.com/attachments/1118477704895922186/1133077645194690581/2023-07-24_20.56.40.png)  |  ![](https://cdn.discordapp.com/attachments/1118477704895922186/1133077646121644043/2023-07-24_20.58.24.png)
+
+End Zone KOTH             |  Grass Zone KOTH
+:-------------------------:|:-------------------------:
+![](https://cdn.discordapp.com/attachments/1118477704895922186/1133077646687866940/2023-07-24_20.59.27.png)  |  ![](https://cdn.discordapp.com/attachments/1118477704895922186/1133077647212150944/2023-07-24_21.02.21.png)
+
+
+
 ## Jackpot
 
 ![Jackpot1](https://github.com/MCIndiaNetwork/MCI-Factions/assets/96543076/5ff44e49-80cb-44d1-b8a6-0b765f3a2321)
