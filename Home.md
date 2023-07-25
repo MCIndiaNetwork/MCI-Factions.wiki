@@ -168,7 +168,9 @@ The options show in the above image (from left to right) are :
 
 
 ## Ranks
+_These are Donator ranks and can only be acquired if you donate for the community. For Further info you can always visit our [website](https://mcindia.net/shop)._
 
+<!---
 Ranks are a very useful feature to somewhat judge the progression of an individual in the game. And for the same reason we got some ranks that players could get in the Factions Server. These ranks are divided into two types : 
 ### 1. Progression Ranks
 - Peasant
@@ -179,7 +181,8 @@ Ranks are a very useful feature to somewhat judge the progression of an individu
 - Deity <br>
 
 _These ranks can be bought using in-game Money by using the command :_ `/ranks`
-### 2. Donator Ranks
+-->
+### Donator Ranks
 - Lord
 - Noble
 - Warlord
@@ -187,7 +190,6 @@ _These ranks can be bought using in-game Money by using the command :_ `/ranks`
 - Paragon
 - Ascendant <br>
 
-_These are Donator ranks and can only be acquired if you donate for the community. For Further info you can always visit our [website](https://mcindia.net/shop)._
 
 
 <!---
