@@ -239,6 +239,12 @@ There are 4 KOTH Zones :
 
 ### Grass Zone KOTH
 - Schedule:  Every Hour
+- Grass Zone Mobs
+  - Debuff: (Druidic Root Prison) Applies Poison and Poison Stacks.Once Poison Stacks reach maximum the player is rooted into a flower cocoon and once the cacoon is broken they are exploded in poison damage.
+  - Flower Spiders
+  - Druidic Warrior
+  - Druidic Archer
+  - Druidic Shaman
 - MiniBoss : Stone Golem (Iron Golem)
   - Health: 2000 HP
   - Passive: Immune to Physical Damage of any sorts 
@@ -247,6 +253,12 @@ There are 4 KOTH Zones :
 
 ### Aqua Zone KOTH 
 - Schedule: Every 4 Hours
+- Aqua Zone Mobs 
+  - Debuff: (Hydro Stasis) Applies water stasis stacks. Stasis stacks slows you down and  cause damage overtime. More stasis stacks applied will cause the player to levitate and take more damage from other damage sources.
+  - Guardian Humanoid
+  - Guardian Hybrid
+  - Elder Humanoid
+  - Toxic Axolotls
 - MiniBoss : Hydromancer (Custom Drowned AI)
   - Health: 2000 HP
   - Passive: Empowers and Heals Other Aqua Zone Mob damage in a 10 block radius
@@ -255,6 +267,12 @@ There are 4 KOTH Zones :
 
 ### End Zone KOTH
 - Schedule: Every 8 Hours
+- End Zone Mobs
+  - Debuff: (Oversoul Gaze) Applies blindness to players. applying more stacks will cause the player to take damage overtime and gain weakness.
+  - Hollowed Endermen
+  - Hollowed Archer
+  - Hollowed Warrior
+  - Wraith
 - MiniBoss : Wraith (Warden)
   - Health: 1500 HP
   - Passive: Gains Life Steal while damaging Players 
@@ -263,6 +281,13 @@ There are 4 KOTH Zones :
 
 ### Nether Zone KOTH 
 - Schedule: Every 16 Hours
+- Nether Zone Mobs
+  - Debuff: (Eternal Blackfire) Applies Wither and fire damage ticks simultanouesly. Additional stacks of Eternal Blackfire causes the target to 
+ignite which causes catastrophic damage.
+  - Blackfire Warrior 
+  - Pyromancer
+  - Blackfire Archer
+  - Blackfire Vexes
 - MiniBoss : Argos (Ravager)
   - Health: 6000 HP
   - Passive: Immune to Projectile Damage
