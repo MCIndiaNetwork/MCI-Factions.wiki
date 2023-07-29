@@ -239,18 +239,34 @@ There are 4 KOTH Zones :
 
 ### Grass Zone KOTH
 - Schedule:  Every Hour
+- MiniBoss : Stone Golem (Iron Golem)
+  - Health: 2000 HP
+  - Passive: Immune to Physical Damage of any sorts 
+  - Ability: Stone Golem Slams the ground causing a shockwave the knocks back and damages nearby players.
 - Rewards: 2500, 1 Enchanted Gapple, 1 Random Simple Enchant Book  
 
 ### Aqua Zone KOTH 
 - Schedule: Every 4 Hours
+- MiniBoss : Hydromancer (Custom Drowned AI)
+  - Health: 2000 HP
+  - Passive: Empowers and Heals Other Aqua Zone Mob damage in a 10 block radius
+  - Ability: Puts you into a stasis engulfing you with water particles. After exiting stasis you take more damage from Aqua Zone Mobs for a short duration.
 - Rewards: 5000, 2 Enchanted Gapples, 1 Random Unique Enchant Book  
 
 ### End Zone KOTH
 - Schedule: Every 8 Hours
+- MiniBoss : Wraith (Warden)
+  - Health: 1500 HP
+  - Passive: Gains Life Steal while damaging Players 
+  - Ability: Fixates its Gaze on the target instilling darkness and causes them to take damage overtime as well as cause hunger and slowness.
 - Rewards: 10000, 4 Enchanted Gapples, 2 Vertical Cobblestone Genbucket, 2 Horizontal Cobblestone Genbucket, 1 Random Elite Enchant Book  
 
 ### Nether Zone KOTH 
 - Schedule: Every 16 Hours
+- MiniBoss : Argos (Ravager)
+  - Health: 6000 HP
+  - Passive: Immune to Projectile Damage
+  - Ability: The more lower the Ravager health is the higher damage it deals.
 - Rewards: 20000, 8 Enchanted Gapples, 1 Creeper Egg, 1 Random Wand Summon, 1 Random Ultimate Enchant Book   
 
 
