@@ -66,9 +66,10 @@ _PvP is Enable in all the Worlds_
 - `/f tntfill` <radius> <amount> - Tnt fill integrated into the tntbank!
 - `/f chest` - Open a virtual faction chest! 
 - `/f version` - Display current faction version.
-- `/f fly` - Gives fly to player only in their own faction claim. (Note : Not in Wilderness or any other's Faction)
+- `/f fly` - Gives fly to player only in their own faction claim. (_Note : Not in Wilderness or any other's Faction_)
 - `/f shop` - Open Shop GUI.
 - `/f check` - Manage All Check Settings.
+- `/f vault` - Opens your faction's vault for keeping items, It can be opened by leader and other faction members if they have permission.
 - `/f weewoo` - Alert all faction members you are being raided.
 - `/f missions` - Open/Manage all mission/objectives to complete!
 - `/f alts` - Manage All Alts via commands.
@@ -89,6 +90,7 @@ _PvP is Enable in all the Worlds_
 - `/leaderboards` - Shows the current Leaderboard consisting of top Factions.
 - `/daily` - Displays daily quests
 - `/vote` - Gives few voting site links, where one can vote daily to get some reward.
+- `/quest` - One can complete various quest and claim its rewards.
 
 
 
@@ -193,7 +195,7 @@ _These ranks can be bought using in-game Money by using the command :_ `/ranks`
 
 
 
-<!---
+
 ## Casino
 
 <div align=center>
@@ -217,7 +219,7 @@ There are 3 types of Chip :
 - Chip 10000$ <br>
 
 _One can buy/sell these Chip by Left/Right Clicking the Sunflower in the Casino Interface_
--->
+
 
 
 ## Envoys
