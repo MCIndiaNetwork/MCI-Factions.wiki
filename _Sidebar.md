@@ -11,7 +11,7 @@
 * ### [Preferences](https://github.com/MCIndiaNetwork/MCI-Factions/wiki#preferences)
 * ### [Ranks](https://github.com/MCIndiaNetwork/MCI-Factions/wiki#ranks)
   - [Donator Ranks](https://github.com/MCIndiaNetwork/MCI-Factions/wiki#2-donator-ranks)
-<!---* ### [Casino](https://github.com/MCIndiaNetwork/MCI-Factions/wiki#casino)-->
+* ### [Casino](https://github.com/MCIndiaNetwork/MCI-Factions/wiki#casino)
 * ### [Envoys](https://github.com/MCIndiaNetwork/MCI-Factions/wiki#envoys)
 * ### [KOTH](https://github.com/MCIndiaNetwork/MCI-Factions/wiki#koth)
   - [Grass Zone KOTH](https://github.com/MCIndiaNetwork/MCI-Factions/wiki#grass-zone-koth)
