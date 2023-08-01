@@ -66,6 +66,7 @@ _PvP is Enable in all the Worlds_
 - `/f tntfill` <radius> <amount> - Tnt fill integrated into the tntbank!
 - `/f chest` - Open a virtual faction chest! 
 - `/f version` - Display current faction version.
+- `/f fly` - Gives fly to player only in their own faction claim. (Note : Not in Wilderness or any other's Faction)
 - `/f shop` - Open Shop GUI.
 - `/f check` - Manage All Check Settings.
 - `/f weewoo` - Alert all faction members you are being raided.
