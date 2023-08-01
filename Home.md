@@ -125,6 +125,8 @@ One can check all the warps using the command `/warps`
 These consists of 6 categories **Blocks**, **Food**, **Decorations**, **Redstone**, **Spawners**, **Ores**,  **Mob Drops**,  **Farming**, and **Misc**.  
 _And one can buy or sell those using in-game balance._
 
+_**Make sure to check the Redstone section, you can buy a custom hopper which works like a super hopper and collects all the drops around the hopper upto a certain area. You can Increase the radius of the hopper by upgrading it.**_
+
 _This Shop GUI can be opened by using_ `/shop`
 
 ### Spawner Shop
@@ -147,6 +149,9 @@ Spawners can be bought using Balance. But the twist is that one need to unlock a
 - **Tier 8** (Iron Golem & Polar Bear) 105,000 Kills 
 - **Tier 9** (Pigline & Enderman) 150,000 Kills. 
 - **Tier 10** (Evoker & Wither Skeleton) 150,000 Kills 
+
+
+
 
 
 ## Preferences
